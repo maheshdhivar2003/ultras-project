@@ -1,0 +1,64 @@
+<%-include("navbar.ejs")%>
+
+<div class="container-fluid bg-white p-4"  >
+    <h1>About Company</h1>
+    <form action="/admin/about_company" method="post">
+
+    <div class="row">
+        <div class="col-md-4 mt-4">
+            Company Name 
+            <input type="text" value="<%=about_company[0].company_name%>" class="form-control" name="company_name" id="">
+        </div>
+        <div class="col-md-4 mt-4">
+            Mobile Number
+            <input type="number" value="<%=about_company[0].company_mobile%>" class="form-control" name="company_mobile"  id="">
+        </div>
+
+        <div class="col-md-4 mt-4">
+            Email
+            <input type="email" value="<%=about_company[0].company_email%>" class="form-control" name="company_email"  >
+        </div>
+        <div class="col-md-12 mt-4">
+            Company Adress
+            <textarea name="company_address"  class="form-control" id=""><%=about_company[0].company_address%></textarea>
+        </div>
+        <div class="col-md-3 mt-4">
+            Whatsapp Number
+            <input type="number" value="<%=about_company[0].company_what%>" name="company_what" class="form-control" id="">
+        </div>
+        <div class="col-md-3 mt-4">
+            Toutube
+            <input type="url" value="<%=about_company[0].youtube%>" name="youtube" class="form-control" id="">
+        </div>
+        <div class="col-md-3 mt-4">
+            instagram
+            <input type="url" value="<%=about_company[0].inst%>" name="inst" class="form-control" id="">
+        </div>
+        <div class="col-md-3 mt-4">
+            Telegram
+            <input type="url" value="<%=about_company[0].telegram%>" name="telegram" class="form-control" id="">
+        </div>
+        <div class="col-md-12 text-center mt-3">
+                    <button class="btn btn-primary">Save Company</button>
+
+        </div>
+    </div>
+
+    </form>
+    
+</div>
+
+<%-include("footer.ejs")%>
+
+
+<!-- CREATE TABLE about_company (
+    id INT PRIMARY KEY AUTO_INCREMENT ,
+    company_name VARCHAR(255) NOT NULL,
+    company_mobile VARCHAR(20),
+    company_email VARCHAR(255),
+    company_address VARCHAR(255),
+    company_what VARCHAR(50),
+    youtube VARCHAR(255),
+    inst VARCHAR(255),
+    telegram VARCHAR(255)
+); -->
